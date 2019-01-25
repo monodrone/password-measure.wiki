@@ -18,9 +18,9 @@ Measure permutations of brute force attack.
                         :  0.17500000000000002 Days
                         :  0.025 Weeks
                         :  0.00625 Months 
-`
++
 The software brute-force needs an update by measuring MIPS/FLOP bogomips of a system with video cards.
-` Software brute-force     : 11.446456516879044 seconds` 
++ Software brute-force     : 11.446456516879044 seconds
 
 
 
