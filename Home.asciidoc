@@ -1,14 +1,16 @@
 # Welcome to the password-measure wiki!
 
 ## Measure permutations of brute force attack. 
-   Example:  That one office laptop desk lock, remember that one in your cubicle? 
+  ----
+ Example:  That one office laptop desk lock, remember that one in your cubicle? 
                It can be enumerated as:
                - 4 numerals long combination lock (Length of variations in sequence)
                - 10 digits per key-space (Number of variations in key-space)
                - 3 seconds of time to set one combination using gcode cnc machine or gpio actuation of some 
                    Rube Goldberg contraption.
                         (Time it takes to enter and submit one password per second)
-                Output:+
+                Output:
+----
 +                   Time to brute-force      : 15120.0 Seconds 
 
                         :  252.0 Minutes
