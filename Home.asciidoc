@@ -1,6 +1,6 @@
-# Welcome to the password-measure wiki!
+Welcome to the password-measure wiki!
 
-## Measure permutations of brute force attack. 
+Measure permutations of brute force attack. 
   ----
  Example:  That one office laptop desk lock, remember that one in your cubicle? 
                It can be enumerated as:
