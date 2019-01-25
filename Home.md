@@ -8,7 +8,7 @@ Welcome to the password-measure wiki!
                - 3 seconds of time to set one combination using gcode cnc machine or gpio actuation of some 
                    Rube Goldberg contraption.
                         (Time it takes to enter and submit one password per second)
-                Output:
+                Output:`
                    Time to brute-force      : 15120.0 Seconds 
 
                         :  252.0 Minutes
@@ -16,9 +16,9 @@ Welcome to the password-measure wiki!
                         :  0.17500000000000002 Days
                         :  0.025 Weeks
                         :  0.00625 Months 
-
+`
 The software brute-force needs an update by measuring MIPS/FLOP bogomips of a system with video cards.
-Software brute-force     : 11.446456516879044 seconds
+`Software brute-force     : 11.446456516879044 seconds`
 
 
 
